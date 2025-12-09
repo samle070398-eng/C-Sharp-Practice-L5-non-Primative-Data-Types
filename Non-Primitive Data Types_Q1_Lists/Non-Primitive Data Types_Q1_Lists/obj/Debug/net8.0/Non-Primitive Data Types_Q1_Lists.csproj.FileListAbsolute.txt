@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\bin\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.exe
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\bin\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.deps.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\bin\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\bin\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\bin\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\refint\Non-Primitive Data Types_Q1_Lists.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\Non-Primitive Data Types_Q1_Lists.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q1_Lists\Non-Primitive Data Types_Q1_Lists\obj\Debug\net8.0\ref\Non-Primitive Data Types_Q1_Lists.dll

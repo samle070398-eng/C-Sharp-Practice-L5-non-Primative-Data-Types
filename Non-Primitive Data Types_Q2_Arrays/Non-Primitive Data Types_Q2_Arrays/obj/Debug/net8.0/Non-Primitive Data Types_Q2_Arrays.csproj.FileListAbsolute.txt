@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\bin\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.exe
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\bin\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.deps.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\bin\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\bin\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\bin\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\refint\Non-Primitive Data Types_Q2_Arrays.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\Non-Primitive Data Types_Q2_Arrays.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q2_Arrays\Non-Primitive Data Types_Q2_Arrays\obj\Debug\net8.0\ref\Non-Primitive Data Types_Q2_Arrays.dll

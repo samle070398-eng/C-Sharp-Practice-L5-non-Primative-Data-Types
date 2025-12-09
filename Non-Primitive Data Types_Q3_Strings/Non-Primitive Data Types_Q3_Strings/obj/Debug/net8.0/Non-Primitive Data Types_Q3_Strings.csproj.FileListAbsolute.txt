@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\bin\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.exe
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\bin\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.deps.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\bin\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\bin\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\bin\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\refint\Non-Primitive Data Types_Q3_Strings.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\Non-Primitive Data Types_Q3_Strings.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q3_Strings\Non-Primitive Data Types_Q3_Strings\obj\Debug\net8.0\ref\Non-Primitive Data Types_Q3_Strings.dll

@@ -1,0 +1,15 @@
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\bin\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.exe
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\bin\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.deps.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\bin\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.runtimeconfig.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\bin\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\bin\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.AssemblyInfoInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.AssemblyInfo.cs
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.csproj.CoreCompileInputs.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.sourcelink.json
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\refint\Non-Primitive Data Types_Q5_Enum.dll
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.pdb
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\Non-Primitive Data Types_Q5_Enum.genruntimeconfig.cache
+D:\UNITY\CoderSchool\Module 2\Lesson 4\Non-Primitive Data Types_Q5_Enum\Non-Primitive Data Types_Q5_Enum\obj\Debug\net8.0\ref\Non-Primitive Data Types_Q5_Enum.dll
